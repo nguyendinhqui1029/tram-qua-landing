@@ -440,14 +440,30 @@ footer a{color:var(--pd);font-weight:600;margin:0 10px}
     var b = e.target.closest && e.target.closest('[data-k]');
     if (b && b.closest('#glist,#gdet')) pick(b.getAttribute('data-k'), !!b.closest('#gdet'));
   });
+  // Link dạng #guide-<khóa>: mở đúng chức năng rồi cuộn tới khung chi tiết (cả khi bấm trong trang lẫn dán link mới)
+  function fromHash(scroll) {
+    var m = location.hash.match(/^#guide-(.+)$/);
+    if (!m || !guides.length) return;
+    query = ''; $('q').value = '';
+    if (guides.some(function (g) { return g.key === m[1]; })) cur = m[1];
+    render();
+    if (scroll) $('guides').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#guide-"]');
+    if (!a) return;
+    e.preventDefault();
+    history.replaceState(null, '', a.getAttribute('href'));
+    fromHash(true);
+  });
+  window.addEventListener('hashchange', function () { fromHash(true); });
   $('q').addEventListener('input', function (e) { query = e.target.value; render(); });
 
   load().then(function (g) {
     guides = g;
-    var m = location.hash.match(/^#guide-(.+)$/);
-    cur = m ? m[1] : (g[0] && g[0].key) || '';
+    cur = (g[0] && g[0].key) || '';
     render();
-    if (m) setTimeout(function () { $('guides').scrollIntoView(); }, 50);
+    if (/^#guide-/.test(location.hash)) setTimeout(function () { fromHash(false); $('guides').scrollIntoView(); }, 50);
   });
 })();
 </script>
