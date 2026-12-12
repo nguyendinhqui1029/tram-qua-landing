@@ -157,6 +157,7 @@
    "steps": [
     "Mở tab Đổi Quà, chọn thương hiệu ở hàng lọc.",
     "Chọn voucher đủ điểm rồi bấm Đổi ngay và xác nhận.",
+    "Đọc Điều kiện sử dụng và Hướng dẫn sử dụng của voucher để biết dùng ở đâu và dùng thế nào.",
     "Nhận mã ngay trên màn hình, bấm Sao chép để dùng.",
     "Voucher đã hết mã thì bấm Yêu cầu, bạn sẽ nhận thông báo khi được cấp mã."
    ],
@@ -174,7 +175,8 @@
    "steps": [
     "Ở tab Đổi Quà bấm Quà đã đổi.",
     "Mỗi mã có nhãn Chưa dùng, Đã dùng hoặc Hết hạn.",
-    "Bấm biểu tượng sao chép để chép mã, bấm Đánh dấu đã dùng khi bạn dùng xong."
+    "Bấm biểu tượng sao chép để chép mã rồi làm theo Hướng dẫn sử dụng ghi dưới mỗi mã (nhập mã hoặc đưa mã khi thanh toán tại thương hiệu áp dụng).",
+    "Bấm Đánh dấu đã dùng khi bạn dùng xong."
    ],
    "screens": [
     "my_vouchers.dart"
