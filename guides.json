@@ -95,7 +95,7 @@
     "Ở So sánh giá, các sản phẩm tương tự giữa các sàn nằm cạnh nhau, sản phẩm rẻ nhất ở bên trái.",
     "Bấm vào sản phẩm để xem chi tiết hoặc bấm Mua ngay để tới sàn."
    ],
-   "tip": "Điểm hiển thị trên sản phẩm chỉ là dự kiến, điểm thật tính theo hoa hồng được xác nhận.",
+   "tip": "Điểm hiển thị trên sản phẩm chỉ là dự kiến, điểm thật được xác nhận sau khi đơn hợp lệ.",
    "screens": [
     "products.dart"
    ],
@@ -143,7 +143,7 @@
     "Xem Điểm khả dụng và Đang chờ duyệt ở đầu trang.",
     "Lọc theo Tất cả, Chờ duyệt hoặc Đã nhận để xem từng đơn."
    ],
-   "tip": "Đơn hiện sau vài phút đến vài giờ. Điểm khả dụng sau khi đơn được duyệt và đối soát thanh toán.",
+   "tip": "Đơn hiện sau vài phút đến vài giờ. Điểm hợp lệ khi đơn mua thành công và đã hết thời hạn đổi trả.",
    "screens": [
     "history.dart"
    ],
