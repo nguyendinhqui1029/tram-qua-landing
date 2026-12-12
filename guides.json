@@ -1,0 +1,230 @@
+{
+ "guides": [
+  {
+   "key": "overview",
+   "icon": "home",
+   "title": "Làm quen với Trạm Quà",
+   "summary": "Trạm Quà giúp bạn mua sắm trên Shopee, Lazada, TikTok Shop như bình thường và tích điểm đổi E-voucher.",
+   "steps": [
+    "Mở app, xem phần giới thiệu rồi bấm Bắt đầu để đăng ký hoặc đăng nhập.",
+    "Thanh menu dưới gồm các tab chính: tạo link, sản phẩm, khuyến mãi, đổi quà và cá nhân.",
+    "Mua hàng qua link của Trạm Quà, đơn hợp lệ sẽ được cộng điểm, rồi dùng điểm đổi E-voucher."
+   ],
+   "tip": "Điểm chỉ dùng để đổi E-voucher, không đổi thành tiền mặt.",
+   "screens": [
+    "landing.dart",
+    "splash.dart",
+    "shell.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "register",
+   "icon": "person_add",
+   "title": "Đăng ký tài khoản",
+   "summary": "Tạo tài khoản bằng email, có mã OTP xác minh.",
+   "steps": [
+    "Ở màn đăng nhập bấm Đăng ký.",
+    "Nhập họ tên, email, mật khẩu (tối thiểu 8 ký tự) và nhập lại mật khẩu.",
+    "Bấm Đăng ký tài khoản, app gửi mã OTP 6 chữ số về email.",
+    "Nhập mã OTP để hoàn tất. Chưa nhận được mã thì bấm Gửi lại mã sau khi hết thời gian chờ."
+   ],
+   "tip": "Không thấy mã trong hộp thư thì kiểm tra mục Thư rác (Spam).",
+   "screens": [
+    "register.dart",
+    "verify.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "login",
+   "icon": "login",
+   "title": "Đăng nhập",
+   "summary": "Đăng nhập bằng email và mật khẩu, hoặc bằng tài khoản Google, Apple.",
+   "steps": [
+    "Nhập email và mật khẩu rồi bấm Đăng nhập.",
+    "Hoặc bấm nút Google/Apple nếu bạn muốn đăng nhập nhanh.",
+    "Quên mật khẩu thì bấm Quên mật khẩu ngay dưới ô mật khẩu."
+   ],
+   "screens": [
+    "login.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "forgot",
+   "icon": "lock_reset",
+   "title": "Quên mật khẩu",
+   "summary": "Đặt lại mật khẩu bằng mã OTP gửi về email.",
+   "steps": [
+    "Ở màn đăng nhập bấm Quên mật khẩu.",
+    "Nhập email đã đăng ký rồi bấm Gửi mã xác thực.",
+    "Nhập mã OTP 6 chữ số (có hiệu lực 5 phút) và mật khẩu mới.",
+    "Quay lại đăng nhập bằng mật khẩu mới."
+   ],
+   "screens": [
+    "forgot.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "link",
+   "icon": "link",
+   "title": "Tạo link tích điểm",
+   "summary": "Dán link sản phẩm từ sàn để tạo link có gắn mã tích điểm của bạn.",
+   "steps": [
+    "Mở app sàn (Shopee, Lazada, TikTok Shop), vào sản phẩm muốn mua, bấm Chia sẻ rồi Sao chép liên kết.",
+    "Mở tab tạo link trong Trạm Quà, bấm Dán (hoặc dán vào ô) rồi bấm Tạo link tích điểm.",
+    "Xem thông tin sản phẩm và mức thưởng, sau đó bấm Mua hàng ngay để mở đúng sản phẩm trên sàn.",
+    "Có thể bấm Sao chép hoặc Chia sẻ để gửi link cho người khác."
+   ],
+   "tip": "Chỉ link tạo trong Trạm Quà mới được ghi nhận điểm. Hãy đặt hàng từ link đó, không mở sản phẩm bằng đường khác.",
+   "screens": [
+    "link.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "products",
+   "icon": "shopping_bag",
+   "title": "Tìm sản phẩm và so sánh giá",
+   "summary": "Tìm sản phẩm trên các sàn, sắp xếp theo liên quan, giá hoặc điểm cao.",
+   "steps": [
+    "Gõ tên sản phẩm vào ô tìm kiếm, chọn sàn ở hàng lọc nếu muốn xem riêng một sàn.",
+    "Chọn tab sắp xếp: Liên quan, So sánh giá hoặc Điểm cao.",
+    "Ở So sánh giá, các sản phẩm tương tự giữa các sàn nằm cạnh nhau, sản phẩm rẻ nhất ở bên trái.",
+    "Bấm vào sản phẩm để xem chi tiết hoặc bấm Mua ngay để tới sàn."
+   ],
+   "tip": "Điểm hiển thị trên sản phẩm chỉ là dự kiến, điểm thật tính theo hoa hồng được xác nhận.",
+   "screens": [
+    "products.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "product-detail",
+   "icon": "inventory_2",
+   "title": "Chi tiết sản phẩm",
+   "summary": "Xem giá, mức giảm, điểm dự kiến và người bán trước khi mua.",
+   "steps": [
+    "Bấm vào một sản phẩm để mở trang chi tiết.",
+    "Xem giá khuyến mãi, giá gốc, % giảm và số điểm dự kiến.",
+    "Bấm Mua ngay để mở sản phẩm trên sàn với link tích điểm.",
+    "Bấm biểu tượng chia sẻ ở góc trên để gửi sản phẩm cho bạn bè."
+   ],
+   "screens": [
+    "product_detail.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "coupons",
+   "icon": "local_offer",
+   "title": "Mã khuyến mãi",
+   "summary": "Lấy mã giảm giá của sàn rồi mua luôn để vừa được giảm vừa tích điểm.",
+   "steps": [
+    "Mở tab Khuyến mãi, chọn sàn ở hàng lọc hoặc dán link sản phẩm để tìm mã phù hợp.",
+    "Bấm Sao chép mã & mua: app chép mã và mở sàn.",
+    "Dán mã ở bước thanh toán trên sàn."
+   ],
+   "tip": "Mã chung của sàn có thể có điều kiện riêng, hãy đọc kỹ trước khi dùng.",
+   "screens": [
+    "coupons.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "history",
+   "icon": "history",
+   "title": "Lịch sử tích điểm",
+   "summary": "Theo dõi từng đơn hàng, điểm đang chờ duyệt và điểm đã nhận.",
+   "steps": [
+    "Vào Cá nhân hoặc Đổi quà rồi bấm Xem lịch sử tích điểm.",
+    "Xem Điểm khả dụng và Đang chờ duyệt ở đầu trang.",
+    "Lọc theo Tất cả, Chờ duyệt hoặc Đã nhận để xem từng đơn."
+   ],
+   "tip": "Đơn hiện sau vài phút đến vài giờ. Điểm khả dụng sau khi đơn được duyệt và đối soát thanh toán.",
+   "screens": [
+    "history.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "gifts",
+   "icon": "redeem",
+   "title": "Đổi quà E-voucher",
+   "summary": "Dùng điểm để đổi mã E-voucher.",
+   "steps": [
+    "Mở tab Đổi Quà, chọn thương hiệu ở hàng lọc.",
+    "Chọn voucher đủ điểm rồi bấm Đổi ngay và xác nhận.",
+    "Nhận mã ngay trên màn hình, bấm Sao chép để dùng.",
+    "Voucher đã hết mã thì bấm Yêu cầu, bạn sẽ nhận thông báo khi được cấp mã."
+   ],
+   "tip": "Đổi rồi không hoàn lại điểm.",
+   "screens": [
+    "gifts.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "my-vouchers",
+   "icon": "confirmation_number",
+   "title": "Quà đã đổi",
+   "summary": "Xem lại các mã đã đổi, hạn dùng và hướng dẫn sử dụng.",
+   "steps": [
+    "Ở tab Đổi Quà bấm Quà đã đổi.",
+    "Mỗi mã có nhãn Chưa dùng, Đã dùng hoặc Hết hạn.",
+    "Bấm biểu tượng sao chép để chép mã, bấm Đánh dấu đã dùng khi bạn dùng xong."
+   ],
+   "screens": [
+    "my_vouchers.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "notifications",
+   "icon": "notifications",
+   "title": "Thông báo",
+   "summary": "Nhận tin khi đơn được ghi nhận, điểm được cộng hoặc voucher được cấp.",
+   "steps": [
+    "Bấm biểu tượng chuông ở đầu màn hình.",
+    "Chọn Tất cả hoặc Chưa đọc để lọc.",
+    "Mở màn thông báo là các tin được đánh dấu đã đọc."
+   ],
+   "screens": [
+    "notifications.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "profile",
+   "icon": "person",
+   "title": "Cá nhân và cài đặt",
+   "summary": "Xem điểm, đổi mật khẩu, đổi ngôn ngữ, bật chế độ tối, đăng xuất hoặc xóa tài khoản.",
+   "steps": [
+    "Mở tab Cá nhân để xem Điểm khả dụng và Đang chờ duyệt.",
+    "Chọn Đổi mật khẩu, Ngôn ngữ hoặc Chế độ tối theo nhu cầu.",
+    "Bấm Đăng xuất để thoát. Bấm Xóa tài khoản nếu muốn xóa toàn bộ điểm và voucher đã đổi."
+   ],
+   "screens": [
+    "profile.dart",
+    "change_password.dart"
+   ],
+   "video": ""
+  },
+  {
+   "key": "guide-policy",
+   "icon": "help",
+   "title": "Hướng dẫn và chính sách trong app",
+   "summary": "Xem hướng dẫn lấy link cho từng sàn và chính sách tích điểm.",
+   "steps": [
+    "Vào Cá nhân rồi bấm Hướng dẫn, chọn sàn Shopee, Lazada hoặc TikTok Shop để xem từng bước có ảnh minh họa.",
+    "Bấm Chính sách để đọc cách tính điểm, thời điểm điểm khả dụng và quyền riêng tư."
+   ],
+   "screens": [
+    "info.dart"
+   ],
+   "video": ""
+  }
+ ]
+}
