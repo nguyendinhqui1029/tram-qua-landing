@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trạm Quà — Mua sắm thông minh, tích điểm đổi quà</title>
+<meta name="description" content="Trạm Quà giúp bạn dán link sản phẩm Shopee, Lazada, TikTok Shop để tích điểm, rồi đổi E-voucher. Đơn hàng được đối soát minh bạch qua AccessTrade.">
+<meta property="og:title" content="Trạm Quà — Mua sắm thông minh, tích điểm đổi quà">
+<meta property="og:description" content="Dán link sản phẩm, mua như bình thường, tích điểm đổi E-voucher.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F97316">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--o:#F97316;--od:#C2410C;--ol:#FFF1E6;--ink:#1F1410;--mut:#6B5A50;--line:#F1E3D8;--bg:#FFFBF7;--gold:#F59E0B}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;letter-spacing:-.02em}
+h2{font-size:clamp(26px,4vw,38px);font-weight:800}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;color:var(--od);background:var(--ol);padding:6px 14px;border-radius:99px;margin-bottom:14px}
+.lead{color:var(--mut);font-size:17px;max-width:620px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:16px;padding:14px 26px;border-radius:14px;border:2px solid transparent;transition:.2s;cursor:pointer}
+.btn-p{background:var(--o);color:#fff;box-shadow:0 8px 24px -8px rgba(249,115,22,.7)}
+.btn-p:hover{background:var(--od);transform:translateY(-2px)}
+.btn-s{background:#fff;color:var(--od);border-color:var(--line)}
+.btn-s:hover{border-color:var(--o)}
+section{padding:84px 0}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,251,247,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+.brand img{width:36px;height:36px;border-radius:10px}
+nav ul{display:flex;gap:28px;list-style:none;font-weight:600;font-size:15px;color:var(--mut)}
+nav ul a:hover{color:var(--o)}
+/* hero */
+.hero{padding:64px 0 90px;background:radial-gradient(900px 500px at 85% 10%,#FFE2CC 0,transparent 60%),radial-gradient(700px 400px at 0 0,#FFF1E6 0,transparent 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,5.4vw,58px);font-weight:800;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--o)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:14px;font-weight:600;color:var(--mut)}
+.trust span:before{content:"✓";color:var(--o);font-weight:800;margin-right:6px}
+/* phone */
+.phone-wrap{position:relative;display:flex;justify-content:center}
+.phone{width:290px;border-radius:44px;background:#1F1410;padding:12px;box-shadow:0 40px 70px -24px rgba(194,65,12,.55)}
+.screen{background:#FFF8F2;border-radius:34px;padding:22px 16px 18px;min-height:540px}
+.screen .top{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px;margin-bottom:18px}
+.screen .top img{width:26px;height:26px;border-radius:8px}
+.screen h4{font-size:19px;text-align:center;font-weight:800}
+.screen p.s{font-size:12px;text-align:center;color:var(--mut);margin:4px 0 14px}
+.card{background:#fff;border-radius:18px;padding:14px;box-shadow:0 4px 18px -8px rgba(0,0,0,.15)}
+.fake{background:#FFF1E6;border-radius:10px;padding:10px 12px;font-size:12px;color:var(--mut)}
+.pbtn{display:block;text-align:center;background:var(--o);color:#fff;border-radius:12px;padding:11px;font-weight:700;font-size:13px;margin-top:10px}
+.okc{margin-top:14px;text-align:center}
+.okc .ic{width:46px;height:46px;border-radius:50%;background:var(--ol);color:var(--o);display:grid;place-items:center;margin:0 auto 6px;font-size:22px;font-weight:800}
+.pill{display:inline-block;background:var(--ol);color:var(--od);font-weight:700;font-size:11px;padding:4px 10px;border-radius:99px}
+.float{position:absolute;background:#fff;border-radius:16px;padding:10px 16px;font-weight:700;font-size:13px;box-shadow:0 14px 34px -10px rgba(0,0,0,.25)}
+.f1{left:0;top:80px}.f2{right:0;bottom:90px}
+/* steps */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px}
+.step .n{width:44px;height:44px;border-radius:14px;background:var(--o);color:#fff;font-weight:800;display:grid;place-items:center;margin-bottom:16px}
+.step h3{font-size:20px;margin-bottom:8px}
+.step p{color:var(--mut);font-size:15px}
+/* merchants */
+.dark{background:#1F1410;color:#fff}
+.dark .lead{color:#D8C7BB}
+.dark .eyebrow{background:rgba(249,115,22,.18);color:#FDBA74}
+.mgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
+.mc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:26px}
+.mc .ic{font-size:26px;margin-bottom:10px}
+.mc h3{font-size:18px;margin-bottom:6px}
+.mc p{color:#D8C7BB;font-size:15px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:40px;font-weight:700;font-size:14px}
+.flow b{background:rgba(249,115,22,.18);color:#FDBA74;padding:9px 16px;border-radius:99px}
+.flow i{color:#FDBA74;font-style:normal}
+/* feats */
+.fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px}
+.feat .ic{width:48px;height:48px;border-radius:14px;background:var(--ol);display:grid;place-items:center;font-size:22px;margin-bottom:14px}
+.feat h3{font-size:17px;margin-bottom:6px}
+.feat p{font-size:14px;color:var(--mut)}
+/* promise */
+.pro{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px}
+.box{border-radius:24px;padding:30px}
+.yes{background:#F0FDF4;border:1px solid #BBF7D0}
+.no{background:#FEF2F2;border:1px solid #FECACA}
+.box h3{font-size:19px;margin-bottom:14px}
+.box li{list-style:none;padding:7px 0 7px 28px;position:relative;font-size:15px}
+.yes li:before{content:"✓";position:absolute;left:0;color:#16A34A;font-weight:800}
+.no li:before{content:"✕";position:absolute;left:0;color:#DC2626;font-weight:800}
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin-top:12px}
+summary{font-weight:700;cursor:pointer;font-size:16px}
+details p{color:var(--mut);margin-top:10px;font-size:15px}
+.faq{max-width:780px;margin:36px auto 0}
+/* cta */
+.final{background:linear-gradient(135deg,#F97316,#EA580C);color:#fff;border-radius:32px;padding:56px 32px;text-align:center}
+.final p{opacity:.92;max-width:560px;margin:12px auto 26px}
+.final .btn{background:#fff;color:var(--od)}
+.contact{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+footer{padding:40px 0 56px;color:var(--mut);font-size:14px;text-align:center}
+footer a{color:var(--od);font-weight:600;margin:0 10px}
+@media(max-width:900px){
+ nav ul{display:none}
+ .hero .wrap,.pro{grid-template-columns:1fr}
+ .grid3,.mgrid{grid-template-columns:1fr}
+ .fgrid{grid-template-columns:repeat(2,1fr)}
+ section{padding:60px 0}.float{display:none}
+}
+@media(max-width:520px){.fgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="logo.svg" alt="Logo Trạm Quà">Trạm Quà</a>
+  <ul><li><a href="#cach-hoat-dong">Cách hoạt động</a></li><li><a href="#nha-ban-hang">Nhà bán hàng</a></li><li><a href="#cam-ket">Cam kết</a></li><li><a href="#hoi-dap">Hỏi đáp</a></li></ul>
+  <a class="btn btn-p" style="padding:10px 20px;font-size:14px" href="#lien-he">Liên hệ hợp tác</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Ứng dụng mua sắm tích điểm</span>
+    <h1>Mua sắm như thường lệ, <em>tích điểm</em> đổi quà</h1>
+    <p class="lead">Dán link sản phẩm Shopee, Lazada hoặc TikTok Shop vào Trạm Quà. Mua hàng trên chính sàn, đơn hoàn tất thì điểm được cộng và đổi lấy E-voucher.</p>
+    <div class="cta">
+      <a class="btn btn-p" href="#cach-hoat-dong">Xem cách hoạt động</a>
+      <a class="btn btn-s" href="#nha-ban-hang">Dành cho nhà bán hàng</a>
+    </div>
+    <div class="trust"><span>Mua trực tiếp trên sàn</span><span>Đối soát qua AccessTrade</span><span>Chỉ tích điểm khi đơn hợp lệ</span></div>
+  </div>
+  <div class="phone-wrap">
+    <div class="float f1">🎁 Dự kiến +120 điểm</div>
+    <div class="phone"><div class="screen">
+      <div class="top"><img src="logo.svg" alt="">Trạm Quà</div>
+      <h4>Tạo link tích điểm</h4>
+      <p class="s">Dán link sản phẩm để tích điểm đổi quà</p>
+      <div class="card">
+        <div class="fake">https://shopee.vn/san-pham-vi-du</div>
+        <span class="pbtn">⚡ Tạo link tích điểm</span>
+      </div>
+      <div class="card okc" style="margin-top:14px">
+        <div class="ic">✓</div>
+        <b style="font-size:14px">Tạo link thành công!</b>
+        <p style="font-size:11px;color:var(--mut);margin:4px 0 8px">Link đã gắn mã tích điểm của bạn</p>
+        <span class="pill">Điểm dùng được sau khi đơn được duyệt</span>
+        <span class="pbtn">Mua hàng ngay</span>
+      </div>
+    </div></div>
+    <div class="float f2">✅ Đơn đã đối soát</div>
+  </div>
+</div></header>
+
+<section id="cach-hoat-dong"><div class="wrap">
+  <span class="eyebrow">3 bước đơn giản</span>
+  <h2>Từ link sản phẩm đến E-voucher</h2>
+  <p class="lead">Người dùng không đổi cách mua. Mọi giao dịch diễn ra trên sàn thương mại điện tử, Trạm Quà chỉ ghi nhận và tích điểm.</p>
+  <div class="grid3">
+    <div class="step"><div class="n">1</div><h3>Dán link sản phẩm</h3><p>Sao chép link sản phẩm từ Shopee, Lazada hoặc TikTok Shop và dán vào ứng dụng. Ứng dụng tạo link có mã theo dõi riêng cho từng lượt bấm.</p></div>
+    <div class="step"><div class="n">2</div><h3>Mua trên sàn</h3><p>Bấm "Mua hàng ngay" để mở đúng sản phẩm trên sàn, đặt hàng và thanh toán như bình thường. Trạm Quà không thu tiền và không xử lý thanh toán.</p></div>
+    <div class="step"><div class="n">3</div><h3>Tích điểm, đổi E-voucher</h3><p>Khi đơn được sàn duyệt và đối soát thanh toán, điểm chuyển sang khả dụng để đổi E-voucher trong ứng dụng.</p></div>
+  </div>
+</div></section>
+
+<section id="nha-ban-hang" class="dark"><div class="wrap">
+  <span class="eyebrow">Dành cho nhà bán hàng và nhà cung cấp chiến dịch</span>
+  <h2>Lưu lượng thật, đối soát rõ ràng, tuân thủ chiến dịch</h2>
+  <p class="lead">Trạm Quà là kênh publisher hoạt động trên nền tảng AccessTrade. Chúng tôi chỉ dẫn người dùng đến trang sản phẩm gốc và chỉ trả thưởng khi nhà bán hàng đã ghi nhận đơn hợp lệ.</p>
+  <div class="mgrid">
+    <div class="mc"><div class="ic">🎯</div><h3>Lưu lượng có chủ đích mua</h3><p>Người dùng chủ động dán link một sản phẩm cụ thể rồi mới mua. Không popup, không chuyển hướng ngầm, không chèn link vào trang khác.</p></div>
+    <div class="mc"><div class="ic">🔎</div><h3>Theo dõi từng lượt bấm</h3><p>Mỗi lượt bấm có mã riêng (sub ID) gắn với người dùng và sàn. Đơn hàng đối chiếu ngược về đúng lượt bấm, dễ kiểm tra khi cần.</p></div>
+    <div class="mc"><div class="ic">💳</div><h3>Chỉ thưởng khi nhà bán hàng đã trả</h3><p>Điểm chỉ khả dụng sau khi đơn được duyệt và quản trị viên xác nhận AccessTrade đã thanh toán. Đơn hủy, đơn hoàn không phát sinh điểm.</p></div>
+    <div class="mc"><div class="ic">🛡️</div><h3>Không rút tiền mặt, không liên kết ngân hàng</h3><p>Thưởng chỉ ở dạng điểm và đổi E-voucher. Cách này hạn chế gian lận đơn ảo và phù hợp quy định pháp luật Việt Nam.</p></div>
+  </div>
+  <div class="flow"><b>Người dùng dán link</b><i>→</i><b>Mở sản phẩm trên sàn</b><i>→</i><b>Đặt hàng</b><i>→</i><b>AccessTrade ghi nhận đơn</b><i>→</i><b>Đối soát thanh toán</b><i>→</i><b>Cộng điểm</b></div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">Vì sao chọn Trạm Quà</span>
+  <h2>Đơn giản cho người dùng, an toàn cho đối tác</h2>
+  <div class="fgrid">
+    <div class="feat"><div class="ic">🔗</div><h3>Link riêng từng lượt</h3><p>Tạo tự động qua API của AccessTrade, kèm mã theo dõi.</p></div>
+    <div class="feat"><div class="ic">⭐</div><h3>Điểm minh bạch</h3><p>Hiển thị điểm dự kiến trước khi mua và trạng thái chờ duyệt, khả dụng.</p></div>
+    <div class="feat"><div class="ic">🎟️</div><h3>Đổi E-voucher</h3><p>Điểm đổi mã quà tặng, mỗi mã có trạng thái chưa dùng, đã dùng, hết hạn.</p></div>
+    <div class="feat"><div class="ic">📱</div><h3>Android và iOS</h3><p>Một ứng dụng Flutter, có hướng dẫn riêng cho từng sàn.</p></div>
+  </div>
+</div></section>
+
+<section id="cam-ket" style="background:#fff"><div class="wrap">
+  <span class="eyebrow">Cam kết tuân thủ</span>
+  <h2>Chúng tôi làm gì và không làm gì</h2>
+  <div class="pro">
+    <div class="box yes"><h3>Chúng tôi cam kết</h3><ul>
+      <li>Chỉ dùng link do AccessTrade cấp cho chiến dịch đã được duyệt</li>
+      <li>Dẫn người dùng đến trang sản phẩm gốc của sàn</li>
+      <li>Nói rõ với người dùng đây là link có tích điểm</li>
+      <li>Tuân thủ điều khoản của từng chiến dịch và nhà bán hàng</li>
+      <li>Đối soát đơn theo dữ liệu từ AccessTrade, không tự nhập tay</li>
+    </ul></div>
+    <div class="box no"><h3>Chúng tôi không làm</h3><ul>
+      <li>Không đặt từ khóa quảng cáo trùng thương hiệu nhà bán hàng</li>
+      <li>Không tự bấm link, không tạo đơn ảo hoặc đơn của chính mình để lấy thưởng</li>
+      <li>Không gắn cookie ngầm, không chuyển hướng cưỡng ép</li>
+      <li>Không rút tiền mặt, không có chương trình giới thiệu bạn bè</li>
+      <li>Không dùng logo hoặc tên nhà bán hàng để giả mạo quan hệ chính thức</li>
+    </ul></div>
+  </div>
+  <p style="margin-top:22px;color:var(--mut);font-size:15px">Chi tiết xem tại <a href="chinh-sach.html" style="color:var(--od);font-weight:700">Chính sách và điều khoản</a>.</p>
+</div></section>
+
+<section id="hoi-dap"><div class="wrap">
+  <div style="text-align:center"><span class="eyebrow">Hỏi đáp</span><h2>Câu hỏi thường gặp</h2></div>
+  <div class="faq">
+    <details><summary>Trạm Quà có thu tiền hoặc xử lý thanh toán không?</summary><p>Không. Người dùng đặt hàng và thanh toán trực tiếp trên sàn. Trạm Quà không nhận tiền của người mua.</p></details>
+    <details><summary>Người dùng nhận được gì?</summary><p>Điểm thưởng, đổi được E-voucher trong ứng dụng. Điểm không quy đổi thành tiền mặt và không rút về ngân hàng.</p></details>
+    <details><summary>Khi nào điểm khả dụng?</summary><p>Sau khi đơn hàng được duyệt và AccessTrade đã thanh toán hoa hồng. Trước đó điểm nằm ở trạng thái chờ duyệt. Điểm trên trang sản phẩm chỉ là dự kiến.</p></details>
+    <details><summary>Đơn hủy hoặc hoàn trả thì sao?</summary><p>Đơn không được nhà bán hàng duyệt hoặc bị hủy, hoàn thì không phát sinh điểm.</p></details>
+    <details><summary>Nhà bán hàng kiểm tra lưu lượng bằng cách nào?</summary><p>Mỗi lượt bấm mang mã sub ID riêng, hiển thị trên báo cáo của AccessTrade. Chúng tôi sẵn sàng cung cấp thêm thông tin kênh khi nhà bán hàng yêu cầu.</p></details>
+  </div>
+</div></section>
+
+<section id="lien-he" style="padding-top:0"><div class="wrap">
+  <div class="final">
+    <h2>Hợp tác cùng Trạm Quà</h2>
+    <p>Nhà bán hàng cần xác minh kênh, xem báo cáo lưu lượng hoặc trao đổi điều kiện chiến dịch, vui lòng liên hệ.</p>
+    <div class="contact">
+      <a class="btn" href="mailto:turtletv10011997@gmail.com">✉️ turtletv10011997@gmail.com</a>
+      <a class="btn" href="chinh-sach.html">Chính sách và điều khoản</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b>Trạm Quà</b> · Ứng dụng tích điểm khi mua sắm</p>
+  <p style="margin-top:6px"><a href="chinh-sach.html">Chính sách</a><a href="#nha-ban-hang">Nhà bán hàng</a><a href="#lien-he">Liên hệ</a></p>
+  <p style="margin-top:12px;font-size:12px">Shopee, Lazada, TikTok Shop và AccessTrade là tên của các bên thứ ba, được nhắc đến chỉ để mô tả cách hoạt động. Trạm Quà không phải đơn vị chính thức của các bên này.</p>
+</div></footer>
+
+</body>
+</html>
