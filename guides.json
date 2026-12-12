@@ -7,7 +7,7 @@
    "summary": "Trạm Quà giúp bạn mua sắm trên Shopee, Lazada, TikTok Shop như bình thường và tích điểm đổi E-voucher.",
    "steps": [
     "Mở app, xem phần giới thiệu rồi bấm Bắt đầu để đăng ký hoặc đăng nhập.",
-    "Thanh menu dưới gồm các tab chính: tạo link, sản phẩm, khuyến mãi, đổi quà và cá nhân.",
+    "Thanh menu dưới gồm các tab chính: tạo link, sản phẩm, khuyến mãi, đổi quà và tài khoản.",
     "Mua hàng qua link của Trạm Quà, đơn hợp lệ sẽ được cộng điểm, rồi dùng điểm đổi E-voucher."
    ],
    "tip": "Điểm chỉ dùng để đổi E-voucher, không đổi thành tiền mặt.",
@@ -139,7 +139,7 @@
    "title": "Lịch sử tích điểm",
    "summary": "Theo dõi từng đơn hàng, điểm đang chờ duyệt và điểm đã nhận.",
    "steps": [
-    "Vào Cá nhân hoặc Đổi quà rồi bấm Xem lịch sử tích điểm.",
+    "Vào Tài khoản hoặc Đổi quà rồi bấm Xem lịch sử tích điểm.",
     "Xem Điểm khả dụng và Đang chờ duyệt ở đầu trang.",
     "Lọc theo Tất cả, Chờ duyệt hoặc Đã nhận để xem từng đơn."
    ],
@@ -201,10 +201,10 @@
   {
    "key": "profile",
    "icon": "person",
-   "title": "Cá nhân và cài đặt",
+   "title": "Tài khoản và cài đặt",
    "summary": "Xem điểm, đổi mật khẩu, đổi ngôn ngữ, bật chế độ tối, đăng xuất hoặc xóa tài khoản.",
    "steps": [
-    "Mở tab Cá nhân để xem Điểm khả dụng và Đang chờ duyệt.",
+    "Mở tab Tài khoản để xem Điểm khả dụng và Đang chờ duyệt.",
     "Chọn Đổi mật khẩu, Ngôn ngữ hoặc Chế độ tối theo nhu cầu.",
     "Bấm Đăng xuất để thoát. Bấm Xóa tài khoản nếu muốn xóa toàn bộ điểm và voucher đã đổi."
    ],
@@ -215,12 +215,28 @@
    "video": ""
   },
   {
+   "key": "about",
+   "icon": "info",
+   "title": "Giới thiệu Trạm Quà",
+   "summary": "Xem giới thiệu chi tiết: cách hoạt động, công dụng E-voucher, quy tắc điểm và hỏi đáp.",
+   "steps": [
+    "Vào tab Tài khoản rồi bấm Giới thiệu Trạm Quà.",
+    "Đọc Cách hoạt động và phần E-voucher để biết dùng điểm đổi quà ra sao.",
+    "Xem Quy tắc điểm và Câu hỏi thường gặp. Cần hỗ trợ thì dùng email ở mục Liên hệ."
+   ],
+   "screens": [
+    "about.dart"
+   ],
+   "video": ""
+  },
+  {
    "key": "guide-policy",
    "icon": "help",
    "title": "Hướng dẫn và chính sách trong app",
    "summary": "Xem hướng dẫn lấy link cho từng sàn và chính sách tích điểm.",
    "steps": [
-    "Vào Cá nhân rồi bấm Hướng dẫn, chọn sàn Shopee, Lazada hoặc TikTok Shop để xem từng bước có ảnh minh họa.",
+    "Vào Tài khoản rồi bấm Hướng dẫn, chọn sàn Shopee, Lazada hoặc TikTok Shop để xem từng bước có ảnh minh họa.",
+    "Kéo xuống cuối màn Hướng dẫn để xem Câu hỏi thường gặp.",
     "Bấm Chính sách để đọc cách tính điểm, thời điểm điểm khả dụng và quyền riêng tư."
    ],
    "screens": [
